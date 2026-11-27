@@ -1,4 +1,12 @@
-# This is a binary file placeholder
-# In a real project, this would be the actual gradle-wrapper.jar binary
-# For GitHub Actions, this will be downloaded automatically by Gradle
-# You can download the actual jar from: https://github.com/gradle/gradle/blob/master/gradle/wrapper/gradle-wrapper.jar
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telebirr Helper</title>
+</head>
+<body>
+  <h1>Telebirr Helper</h1>
+  <p>Welcome to your Telebirr Helper website!</p>
+</body>
+</html>
